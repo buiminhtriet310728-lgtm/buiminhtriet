@@ -88,9 +88,9 @@
             <div class="contact-content">
                 <p>Tôi rất vui lòng nhận được tin nhắn từ bạn!</p>
                 <div class="contact-links">
-                    <a href="mailto:email@example.com" class="contact-link">buiminhtriet310728@gmail.com</a>
-                    <a href="https://github.com" target="_blank" class="contact-link">💻 GitHub</a>
-                    <a href="https://linkedin.com" target="_blank" class="contact-link">💼 LinkedIn</a>
+                    <a href="mailto:email@example.com" class="contact-link">Email</a>
+                    <a href="https://github.com" target="_blank" class="contact-link">GitHub</a>
+                    <a href="https://linkedin.com" target="_blank" class="contact-link">LinkedIn</a>
                 </div>
             </div>
         </div>
