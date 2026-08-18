@@ -42,7 +42,7 @@
                     <div class="skills">
                         <h3>Kỹ năng</h3>
                         <div class="skill-list">
-                            <span class="skill-tag">HTML</span>                        
+                            <span class="skill-tag"> </span>                        
                         </div>
                     </div>
                 </div>
